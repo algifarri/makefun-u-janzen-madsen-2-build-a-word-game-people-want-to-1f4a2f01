@@ -20,14 +20,14 @@ Serve `game/` with any static server (`node serve.ts`, then open http://localhos
 | New game | N |
 | How to play | ? button |
 
-You have 8 letter tiles and 90 seconds to reach 150 points. Words must be 3–7 letters, in the built-in wordbook of 2,074 plain English words, spelled only with tiles on your rack, and no word may be played twice in a round. Each letter you play is replaced by a fresh one — and the refill always seeds the letters of a word that continues your chain, so a rack can never dead-end. Longer words score more (10 points a letter), a chain of 3 pays ×2, a chain of 6 pays ×3. Break a rule and the word is refused with the reason on the message line — the chain survives.
+You have 8 letter tiles and 90 seconds to reach 150 points. Words must be 3–7 letters, in the built-in wordbook of 2,073 plain English words, spelled only with tiles on your rack, and no word may be played twice in a round. Each letter you play is replaced by a fresh one — and the refill always seeds the letters of a word that continues your chain, so a rack can never dead-end. Longer words score more (10 points a letter), a chain of 3 pays ×2, a chain of 6 pays ×3. Break a rule and the word is refused with the reason on the message line — the chain survives.
 
 ## Layout
 
 - `game/index.html` — the page; `game/style.css` — the look
 - `game/src/main.js` — boot and the one loop
 - `game/src/config.js` — tuning: clock, target, rack, scoring
-- `game/src/words.js` — the wordbook (2,074 words)
+- `game/src/words.js` — the wordbook (2,073 words)
 - `game/src/state.js` — the rules: rack, chain, refill, clock, win/lose
 - `game/src/render.js` — every pixel: rack, banner, meters, history, cards
 - `game/src/input.js` — mouse and keyboard
